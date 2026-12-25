@@ -1,0 +1,6 @@
+{
+  "name": "Garda Konstitusi",
+  "description": "Media Pembelajaran Interaktif (MPI) Pendidikan Pancasila Kelas XII Fase F berbasis petualangan 3D tentang perilaku warga negara yang berkesadaran hukum berdasarkan UUD NRI Tahun 1945.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
